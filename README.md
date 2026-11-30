@@ -55,6 +55,7 @@ Join the discussion on [r/HardwareTest](https://www.reddit.com/r/HardwareTest/) 
 * [DeviceTests Gamepad Tester](https://devicetests.com/controller-test) - Browser-based controller and gamepad testing tool.
 * [Online Gamepad Tester](https://gamepadtester.net/) - Test gamepad buttons, joysticks, and controller input.
 * [Gamepad Viewer](https://gamepadviewer.com/) - Visualize gamepad input for testing, streaming, and controller display.
+* [ControllerTest.com](https://controllertest.com/) - Free browser-based controller tester for buttons, sticks, triggers, stick drift, circularity and deadzone, with vibration and button tests.
 
 ## Monitor and Screen Testing
 
