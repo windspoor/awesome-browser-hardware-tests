@@ -32,6 +32,7 @@ Join the discussion on [r/HardwareTest](https://www.reddit.com/r/HardwareTest/) 
 ## All-in-One Hardware Testing
 
 * [HardwareTest.org](https://hardwaretest.org/) - A collection of free browser-based tools for testing monitors, keyboards, mice, audio devices, webcams, controllers, click speed, and more.
+* [Device Tool Shed](https://devicetoolshed.com/) - Free browser checks for keyboards, microphones, webcams, speakers, displays, touchscreens, and controllers.
 
 ## Mouse Testing
 
