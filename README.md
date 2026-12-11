@@ -59,6 +59,7 @@ Join the discussion on [r/HardwareTest](https://www.reddit.com/r/HardwareTest/) 
 ## Monitor and Screen Testing
 
 * [Dead Pixel Test](https://deadpixeltest.org/) - Test your monitor for dead pixels, stuck pixels, and display issues.
+* [Display Checkup](https://www.displaycheckup.com/) - Browser-based monitor testing toolkit covering dead pixels, uniformity, burn-in, and refresh timing, with a guided OLED inspection.
 * [EIZO Monitor Test](https://www.eizo.be/monitor-test/) - Professional monitor test patterns for checking display quality.
 * [Lagom LCD Monitor Test Pages](http://www.lagom.nl/lcd-test/) - Classic LCD monitor test pages for contrast, sharpness, gamma, and response.
 * [DeviceTests Dead Pixel Test](https://devicetests.com/dead-pixel-test) - Browser-based dead pixel and screen test.
