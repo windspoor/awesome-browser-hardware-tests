@@ -92,6 +92,7 @@ Join the discussion on [r/HardwareTest](https://www.reddit.com/r/HardwareTest/) 
 * [BrowserBench Speedometer](https://browserbench.org/Speedometer3.0/) - Measure web app responsiveness and browser performance.
 * [MotionMark](https://browserbench.org/MotionMark1.3/) - Browser graphics performance benchmark.
 * [WebGL Aquarium](https://webglsamples.org/aquarium/aquarium.html) - WebGL graphics performance demo and stress test.
+* [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) - Compare frame times with and without lightning in one WebGPU scene. Contains flashes.
 
 ## Contributing
 
