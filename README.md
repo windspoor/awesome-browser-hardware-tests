@@ -40,6 +40,9 @@ Join the discussion on [r/HardwareTest](https://www.reddit.com/r/HardwareTest/) 
 * [DeviceTests Mouse Test](https://devicetests.com/mouse-test) - Test mouse buttons, scroll wheel, and basic mouse input.
 * [CPS Test Polling Rate Test](https://cpstest.org/polling-rate-test/) - Online mouse polling rate checker.
 * [Click Speed Tester Mouse Rate Checker](https://clickspeedtester.com/mouse-polling-rate-checker/) - Check average and maximum mouse polling rate online.
+* [CheckYourCPS Mouse Click Test](https://checkyourcps.com/mouse-click-test) - Check whether left, right, middle, and side mouse buttons register, and spot suspected double-firing switches.
+* [CheckYourCPS Double Click Test](https://checkyourcps.com/double-click-test) - Check whether a single press registers twice or an intended double-click registers as one click, and measure the gap between clicks.
+* [CheckYourCPS Scroll Test](https://checkyourcps.com/scroll-test) - Check the mouse wheel in both directions for reverse ticks and long gaps between scroll events.
 
 ## Keyboard Testing
 
